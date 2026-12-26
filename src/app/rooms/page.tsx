@@ -173,12 +173,12 @@ export default function RoomsPage() {
                 {/* Bottom Action / Price Bar */}
                 <div className="pt-6 border-t border-[#F1EDE4] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                   <div>
-                    <span className="block text-[10px] uppercase tracking-wider text-[#221F1E]/60 font-medium">
+                    {/* <span className="block text-[10px] uppercase tracking-wider text-[#221F1E]/60 font-medium">
                       Opening Rates
                     </span>
                     <span className="font-serif text-2xl font-bold text-[#C35A38]">
                       Coming Soon
-                    </span>
+                    </span> */}
                     <span className="block text-xs text-[#221F1E]/60">
                       Contact us for early-bird availability
                     </span>
