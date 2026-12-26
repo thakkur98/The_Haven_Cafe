@@ -95,13 +95,13 @@ export default function HomePage() {
               <BedDouble className="w-4 h-4" />
               <span>Inquire Stay on WhatsApp</span>
             </button>
-            <button
+            {/* <button
               onClick={() => openComingSoon("The Local Roost Cafe Menu")}
               className="w-full sm:w-auto bg-white/90 hover:bg-white text-[#221F1E] font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2 backdrop-blur-sm"
             >
               <Coffee className="w-4 h-4 text-[#C35A38]" />
               <span>The Cafe & Menu (Coming Soon)</span>
-            </button>
+            </button> */}
           </div>
         </div>
 
@@ -150,7 +150,7 @@ export default function HomePage() {
                 </p>
               </div>
               <div className="pt-2 flex items-center justify-between border-t border-[#E8E2D8]/60">
-                <span className="text-xs font-semibold text-[#4A5B4E]">Opening Rates: Coming Soon</span>
+                {/* <span className="text-xs font-semibold text-[#4A5B4E]">Opening Rates: Coming Soon</span> */}
                 <Link
                   href="/rooms"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#C35A38] group-hover:translate-x-1 transition-transform"
@@ -304,14 +304,14 @@ export default function HomePage() {
                 </div>
 
                 <div className="p-6 pt-0 border-t border-[#F1EDE4] mt-4 flex items-center justify-between">
-                  <div>
+                  {/* <div>
                     <span className="text-[10px] text-[#221F1E]/60 block uppercase">
                       Opening Rates
                     </span>
                     <span className="font-serif text-lg font-bold text-[#C35A38]">
                       Coming Soon
                     </span>
-                  </div>
+                  </div> */}
                   <button
                     onClick={() => openRoomModal(room.id)}
                     className="bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold px-4 py-2 rounded-xl transition-all shadow-xs flex items-center gap-1.5"
